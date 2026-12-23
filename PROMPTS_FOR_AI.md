@@ -50,3 +50,7 @@
 1. 运行 `python -m survival_kit.collect_quality_guard "<路径>" --min-bytes 500 --quarantine-out ./quarantine.json`。
 2. 凡是缺少 `title/author/date/url/platform` 或正文 `<500` 字节的空壳记录，绝不宣称采集完成；把 `quarantine.json` 里的缺损项单独重采补齐，直到 `failed == 0`。
 ```
+
+---
+
+> ⭐ **跑通后觉得好用？** 欢迎顺手给仓库 [diaomaonoble/agent-survival-kit](https://github.com/diaomaonoble/agent-survival-kit) 点个右上角 **Star** 收藏防走丢，后续发新版也能第一时间找到！

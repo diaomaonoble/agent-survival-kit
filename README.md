@@ -51,5 +51,10 @@ python -m survival_kit.win_usb_hub_diag
 
 > **交给你的 AI 直接调用？** 复制 [PROMPTS_FOR_AI.md](./PROMPTS_FOR_AI.md) 里的现成提示词即可。
 
+## ⭐ 支持与交流
+
+如果这个工具帮你省下了时间，欢迎顺手点一下右上角的 **⭐ Star** 收藏防走丢，也让更多有需要的朋友看到！  
+遇到问题或有改进想法，欢迎直接提 [Issue](https://github.com/diaomaonoble/agent-survival-kit/issues) 或 PR。
+
 ## License
 MIT
